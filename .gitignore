@@ -1,0 +1,17 @@
+# Build artifacts
+/build/
+
+# Generated data and reports
+/data/results.csv
+/reports/*.png
+/reports/informe.md
+/reports/machine_specs.md
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

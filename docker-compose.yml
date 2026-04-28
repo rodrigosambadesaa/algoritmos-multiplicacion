@@ -1,0 +1,8 @@
+services:
+  benchmark:
+    build: .
+    container_name: bigint-benchmark
+    volumes:
+      - ./:/workspace
+    working_dir: /workspace
+    command: bash -lc "make benchmark && python scripts/generate_report.py && ls -lah data reports"
